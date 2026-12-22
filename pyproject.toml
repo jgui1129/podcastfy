@@ -51,7 +51,7 @@ langchain-community = "^0.3.5"
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^8.3.3"
-black = "^24.8.0"
+black = ">=24.8,<27.0"
 sphinx = ">=8.0.2"
 nbsphinx = "0.9.5"
 ipykernel = "^6.29.5"
