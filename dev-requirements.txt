@@ -1,6 +1,6 @@
 alabaster==0.7.16 ; python_version >= "3.11" and python_version < "4.0"
 annotated-types==0.7.0 ; python_version >= "3.11" and python_version < "4.0"
-anyio==4.6.0 ; python_version >= "3.11" and python_version < "4.0"
+anyio==4.14.2 ; python_version >= "3.11" and python_version < "4.0"
 appnope==0.1.4 ; python_version >= "3.11" and python_version < "4.0" and platform_system == "Darwin"
 asttokens==2.4.1 ; python_version >= "3.11" and python_version < "4.0"
 attrs==24.2.0 ; python_version >= "3.11" and python_version < "4.0"
